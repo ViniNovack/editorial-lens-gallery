@@ -32,6 +32,13 @@ export const experiences: Experience[] = [
           "Texto provisório: participação nas atividades da equipe de robótica da PUCPR, colaborando no desenvolvimento de projetos e na aplicação prática de conhecimentos de computação e tecnologia.",
       },
       {
+        title: "Vice-presidente do Clube de Estudos Computacionais e Cibernéticos",
+        start: "2026",
+        end: "",
+        description:
+          "Texto provisório: atuação na vice-presidência do Clube de Estudos Computacionais e Cibernéticos, contribuindo para a organização das atividades, o planejamento de iniciativas e o desenvolvimento da comunidade acadêmica.",
+      },
+      {
         title: "Monitor de Raciocínio Algorítmico",
         start: "2026",
         end: "",
@@ -40,35 +47,5 @@ export const experiences: Experience[] = [
       },
     ],
     tools: ["PYTHON", "LÓGICA DE PROGRAMAÇÃO", "DIDÁTICA"],
-  },
-  {
-    id: "clube-estudos-computacionais",
-    company: "Clube de Estudos Computacionais",
-    logo: pucprLogo,
-    brand: { primary: "200 85% 42%", secondary: "230 55% 16%" },
-    roles: [
-      {
-        title: "Membro",
-        start: "2025",
-        end: "2026",
-        description:
-          "Texto provisório: participação em encontros de estudo sobre temas de computação, inteligência artificial e ciência de dados.",
-      },
-      {
-        title: "Organizador",
-        start: "2026",
-        end: "",
-        description:
-          "Texto provisório: organização de encontros, definição de temas e apoio aos novos membros.",
-      },
-      {
-        title: "Vice-presidente do Clube de Estudos Computacionais e Cibernéticos",
-        start: "2026",
-        end: "",
-        description:
-          "Texto provisório: atuação na vice-presidência do Clube de Estudos Computacionais e Cibernéticos, contribuindo para a organização das atividades, o planejamento de iniciativas e o desenvolvimento da comunidade acadêmica.",
-      },
-    ],
-    tools: ["INTELIGÊNCIA ARTIFICIAL", "CIÊNCIA DE DADOS", "LIDERANÇA"],
   },
 ];
