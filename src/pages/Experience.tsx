@@ -42,7 +42,7 @@ const Experience = () => {
             {exp.roles.map((role) => (
               <li key={role.title} className="relative">
                 <span className="absolute -left-[2.55rem] top-1.5 h-4 w-4 rounded-full bg-[hsl(var(--brand))] ring-4 ring-background" />
-                <p className="text-xs font-bold tracking-widest uppercase text-muted-foreground">{role.start} — {role.end}</p>
+                <p className="text-xs font-bold tracking-widest uppercase text-muted-foreground">{role.end ? `${role.start} — ${role.end}` : role.start}</p>
                 <h3 className="mt-1 font-display text-2xl md:text-3xl font-bold">{role.title}</h3>
                 <p className="mt-3 leading-relaxed text-foreground/80">{role.description}</p>
               </li>
