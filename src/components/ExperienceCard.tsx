@@ -32,8 +32,13 @@ export function ExperienceCard({ experience }: { experience: Experience }) {
             {experience.roles.map((role, index) => (
               <div
                 key={role.title}
-                className={`flex min-w-0 flex-col ${index % 2 === 0 ? "row-start-1 items-start justify-end text-left pb-3" : "row-start-2 items-start justify-start text-left pt-3"}`}
-                style={{ gridColumnStart: index + 1 }}
+                className={`flex min-w-0 flex-col ${index % 2 === 0 ? "row-start-1 items-end justify-end text-right pb-3" : "row-start-2 items-start justify-start text-left pt-3"}`}
+                style={{
+                  gridColumnStart:
+                    index % 2 === 0
+                      ? experience.roles.length - Math.floor(index / 2)
+                      : Math.floor(index / 2) + 1,
+                }}
               >
                 {index % 2 !== 0 && (
                   <span className="mb-3 h-3 w-3 shrink-0 rounded-full bg-[hsl(0_0%_100%)] ring-4 ring-[hsl(var(--brand)/0.6)]" />
