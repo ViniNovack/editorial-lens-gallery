@@ -1,15 +1,10 @@
 import { BackgroundSymbols } from "@/components/BackgroundSymbols";
 import { Layout } from "@/components/Layout";
 import { Mail, Linkedin, Github, Sigma, Pi } from "lucide-react";
-import { motion, useScroll, useTransform } from "framer-motion";
 import { RevealText } from "@/components/RevealText";
 import profileAsset from "@/assets/foto-de-perfil-azul.jpeg.asset.json";
 
 const Contact = () => {
-  const { scrollY } = useScroll();
-  const sigmaY = useTransform(scrollY, [0, 1200], [0, 180]);
-  const piY = useTransform(scrollY, [0, 1200], [0, -160]);
-
   return (
     <Layout>
       <BackgroundSymbols left={Sigma} right={Pi} />
@@ -43,7 +38,7 @@ const Contact = () => {
             </RevealText>
           </div>
 
-          <div className="hidden lg:block lg:sticky lg:top-24">
+          <div className="hidden lg:block lg:fixed lg:top-24 lg:right-20 lg:w-[38vw] xl:right-32 xl:w-[min(38vw,560px)] z-20">
             <div className="aspect-[4/5] bg-secondary overflow-hidden">
               <img src={profileAsset.url} alt="Vinícius Jimenez Novack" className="w-full h-full object-cover" />
             </div>
