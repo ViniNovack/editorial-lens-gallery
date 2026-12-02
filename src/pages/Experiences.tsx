@@ -1,12 +1,12 @@
 import { BackgroundSymbols } from "@/components/BackgroundSymbols";
-import { BriefcaseBusiness, Building2 } from "lucide-react";
+import { Building2, Handshake } from "lucide-react";
 import { Layout } from "@/components/Layout";
 import { ExperienceCard } from "@/components/ExperienceCard";
 import { experiences } from "@/data/experiences";
 
 const Experiences = () => (
   <Layout>
-      <BackgroundSymbols left={Building2} right={BriefcaseBusiness} />
+      <BackgroundSymbols left={Building2} right={Handshake} />
     <div className="relative overflow-hidden">
 
       <section className="container-wide relative z-10 pt-16 md:pt-24 pb-16 md:pb-20">
