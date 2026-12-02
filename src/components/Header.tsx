@@ -4,6 +4,7 @@ import { Menu, X, Sun, Moon } from "lucide-react";
 import { useTheme } from "next-themes";
 
 const navItems = [
+  { label: "Experiências", path: "/experiencias" },
   { label: "Projetos", path: "/work" },
   { label: "Formação", path: "/formacao" },
   { label: "Sobre", path: "/contact" },

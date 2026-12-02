@@ -6,6 +6,8 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { ThemeProvider } from "next-themes";
 import Index from "./pages/Index";
 import Work from "./pages/Work";
+import Experiences from "./pages/Experiences";
+import Experience from "./pages/Experience";
 import Project from "./pages/Project";
 import Formacao from "./pages/Formacao";
 import School from "./pages/School";
@@ -24,6 +26,8 @@ const App = () => (
         <BrowserRouter>
           <Routes>
             <Route path="/" element={<Index />} />
+            <Route path="/experiencias" element={<Experiences />} />
+            <Route path="/experiencias/:id" element={<Experience />} />
             <Route path="/work" element={<Work />} />
             <Route path="/work/:id" element={<Project />} />
             <Route path="/formacao" element={<Formacao />} />
