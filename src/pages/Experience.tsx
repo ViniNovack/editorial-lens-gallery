@@ -28,7 +28,7 @@ const Experience = () => {
           </div>
         </section>
 
-        <section className="container-wide py-16 grid gap-12 md:grid-cols-[1fr_2fr]">
+        <section className="container-wide py-16 grid gap-8 md:grid-cols-[minmax(150px,0.7fr)_minmax(0,2.3fr)]">
           <div>
             <h2 className="mb-4 text-xs font-bold tracking-widest uppercase text-muted-foreground">Ferramentas</h2>
             <div className="flex flex-wrap gap-2">
