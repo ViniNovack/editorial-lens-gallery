@@ -23,25 +23,26 @@ export function ExperienceCard({ experience }: { experience: Experience }) {
       </div>
 
       <div className="px-8 md:px-16 pb-14 pt-8">
-        <div className="relative">
-          <div className="absolute left-0 right-0 top-[calc(100%-0.4rem)] h-px bg-[hsl(0_0%_100%/0.5)]" />
-          <div
-            className="relative grid gap-6"
-            style={{ gridTemplateColumns: `repeat(${experience.roles.length}, minmax(0, 1fr))` }}
-          >
+        <div className="relative min-h-[260px]">
+          <div className="absolute left-0 right-0 top-1/2 h-px bg-[hsl(0_0%_100%/0.5)]" />
+          <div className="relative grid min-h-[260px] grid-cols-2 grid-rows-2 gap-x-6">
             {experience.roles.map((role, index) => (
               <div
                 key={role.title}
-                className={`flex flex-col ${index % 2 === 0 ? "items-end text-right" : "items-start text-left"}`}
-                style={{ gridColumnStart: experience.roles.length - index }}
+                className={`flex flex-col ${index % 2 === 0 ? "col-start-2 row-start-1 items-end justify-end text-right pb-3" : "col-start-1 row-start-2 items-start justify-start text-left pt-3"}`}
               >
+                {index % 2 !== 0 && (
+                  <span className="mb-3 h-3 w-3 rounded-full bg-[hsl(0_0%_100%)] ring-4 ring-[hsl(var(--brand)/0.6)]" />
+                )}
                 <span className="font-display text-xl md:text-3xl font-bold text-[hsl(0_0%_100%)]">
                   {role.title}
                 </span>
-                <span className="mb-3 text-xs font-sans tracking-widest uppercase text-[hsl(0_0%_100%/0.75)]">
+                <span className="text-xs font-sans tracking-widest uppercase text-[hsl(0_0%_100%/0.75)]">
                   {role.end && role.end !== "Atual" ? `${role.start} — ${role.end}` : role.start}
                 </span>
-                <span className="h-3 w-3 rounded-full bg-[hsl(0_0%_100%)] ring-4 ring-[hsl(var(--brand)/0.6)]" />
+                {index % 2 === 0 && (
+                  <span className="mt-3 h-3 w-3 rounded-full bg-[hsl(0_0%_100%)] ring-4 ring-[hsl(var(--brand)/0.6)]" />
+                )}
               </div>
             ))}
           </div>
