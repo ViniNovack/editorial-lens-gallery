@@ -29,13 +29,17 @@ export function ExperienceCard({ experience }: { experience: Experience }) {
             className="relative grid gap-6"
             style={{ gridTemplateColumns: `repeat(${experience.roles.length}, minmax(0, 1fr))` }}
           >
-            {experience.roles.map((role) => (
-              <div key={role.title} className="flex flex-col">
+            {experience.roles.map((role, index) => (
+              <div
+                key={role.title}
+                className={`flex flex-col ${index % 2 === 0 ? "items-end text-right" : "items-start text-left"}`}
+                style={{ gridColumnStart: experience.roles.length - index }}
+              >
                 <span className="font-display text-xl md:text-3xl font-bold text-[hsl(0_0%_100%)]">
                   {role.title}
                 </span>
                 <span className="mb-3 text-xs font-sans tracking-widest uppercase text-[hsl(0_0%_100%/0.75)]">
-                  {role.start} — {role.end}
+                  {role.end && role.end !== "Atual" ? `${role.start} — ${role.end}` : role.start}
                 </span>
                 <span className="h-3 w-3 rounded-full bg-[hsl(0_0%_100%)] ring-4 ring-[hsl(var(--brand)/0.6)]" />
               </div>
