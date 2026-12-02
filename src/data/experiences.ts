@@ -27,14 +27,14 @@ export const experiences: Experience[] = [
       {
         title: "Integrante da Equipe de Robótica PUCPR",
         start: "2026",
-        end: "Atual",
+        end: "",
         description:
           "Texto provisório: participação nas atividades da equipe de robótica da PUCPR, colaborando no desenvolvimento de projetos e na aplicação prática de conhecimentos de computação e tecnologia.",
       },
       {
         title: "Monitor de Raciocínio Algorítmico",
         start: "2026",
-        end: "Atual",
+        end: "",
         description:
           "Texto provisório: apoio aos estudantes na disciplina de Raciocínio Algorítmico, tirando dúvidas, revisando exercícios e auxiliando no desenvolvimento da lógica de programação.",
       },
@@ -57,9 +57,16 @@ export const experiences: Experience[] = [
       {
         title: "Organizador",
         start: "2026",
-        end: "Atual",
+        end: "",
         description:
           "Texto provisório: organização de encontros, definição de temas e apoio aos novos membros.",
+      },
+      {
+        title: "Vice-presidente do Clube de Estudos Computacionais e Cibernéticos",
+        start: "2026",
+        end: "",
+        description:
+          "Texto provisório: atuação na vice-presidência do Clube de Estudos Computacionais e Cibernéticos, contribuindo para a organização das atividades, o planejamento de iniciativas e o desenvolvimento da comunidade acadêmica.",
       },
     ],
     tools: ["INTELIGÊNCIA ARTIFICIAL", "CIÊNCIA DE DADOS", "LIDERANÇA"],
