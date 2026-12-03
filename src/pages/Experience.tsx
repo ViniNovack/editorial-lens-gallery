@@ -38,15 +38,29 @@ const Experience = () => {
             </div>
           </div>
 
-          <ol className="relative border-l-2 border-[hsl(var(--brand))] pl-8 space-y-12">
-            {exp.roles.map((role) => (
-              <li key={role.title} className="relative">
-                <span className="absolute -left-[2.55rem] top-1.5 h-4 w-4 rounded-full bg-[hsl(var(--brand))] ring-4 ring-background" />
-                <p className="text-xs font-bold tracking-widest uppercase text-muted-foreground">{role.end ? `${role.start} — ${role.end}` : role.start}</p>
-                <h3 className="mt-1 font-display text-2xl md:text-3xl font-bold">{role.title}</h3>
-                <p className="mt-3 leading-relaxed text-foreground/80">{role.description}</p>
-              </li>
-            ))}
+          <ol className="relative space-y-12">
+            <span aria-hidden className="absolute bottom-2 left-3 top-2 w-0.5 -translate-x-1/2 bg-[hsl(var(--brand))] md:left-1/2" />
+            {exp.roles.map((role, index) => {
+              const onRight = index % 2 === 0;
+              return (
+                <li key={role.title} className="relative pl-10 md:grid md:grid-cols-2 md:gap-16 md:pl-0">
+                  <span aria-hidden className="absolute left-3 top-1.5 h-4 w-4 -translate-x-1/2 rounded-full bg-[hsl(var(--brand))] ring-4 ring-background md:left-1/2" />
+                  <div
+                    className={
+                      onRight
+                        ? "md:col-start-2 md:row-start-1"
+                        : "md:col-start-1 md:row-start-1 md:text-right"
+                    }
+                  >
+                    <p className="text-xs font-bold tracking-widest uppercase text-muted-foreground">
+                      {role.end ? `${role.start} — ${role.end}` : role.start}
+                    </p>
+                    <h3 className="mt-1 font-display text-2xl md:text-3xl font-bold">{role.title}</h3>
+                    <p className="mt-3 leading-relaxed text-foreground/80">{role.description}</p>
+                  </div>
+                </li>
+              );
+            })}
           </ol>
         </section>
       </div>
