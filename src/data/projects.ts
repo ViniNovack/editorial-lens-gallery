@@ -195,8 +195,7 @@ Foi muito gratificante desenvolver um projeto tão desafiador em equipe. Mesmo t
     coverImage: trackCover,
     images: [
       trackCover,
-      plantaUtilizada,
-      modeloLogico,
+      [plantaUtilizada, modeloLogico],
       fotoEquipeAeroporto,
     ],
   }
