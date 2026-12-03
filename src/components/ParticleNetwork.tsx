@@ -13,7 +13,7 @@ export const ParticleNetwork = ({ color }: { color: string }) => {
     let pts: P[] = [];
     let w = 0, h = 0, raf = 0;
     const mouse = { x: -9999, y: -9999 };
-    const LINK = 150;
+    const LINK = 200;
 
     const resize = () => {
       const dpr = window.devicePixelRatio || 1;
@@ -43,12 +43,12 @@ export const ParticleNetwork = ({ color }: { color: string }) => {
           const d = Math.hypot(dx, dy);
           if (d < LINK) {
             ctx.strokeStyle = `hsl(${color} / ${(1 - d / LINK) * 0.35})`;
-            ctx.lineWidth = 1;
+            ctx.lineWidth = 1.5;
             ctx.beginPath(); ctx.moveTo(pts[i].x, pts[i].y); ctx.lineTo(all[j].x, all[j].y); ctx.stroke();
           }
         }
         ctx.fillStyle = `hsl(${color} / 0.6)`;
-        ctx.beginPath(); ctx.arc(pts[i].x, pts[i].y, 2, 0, Math.PI * 2); ctx.fill();
+        ctx.beginPath(); ctx.arc(pts[i].x, pts[i].y, 3, 0, Math.PI * 2); ctx.fill();
       }
       if (!reduce) raf = requestAnimationFrame(draw);
     };
