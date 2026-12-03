@@ -4,6 +4,7 @@ import { ArrowLeft } from "lucide-react";
 import { Layout } from "@/components/Layout";
 import { experiences } from "@/data/experiences";
 import NotFound from "./NotFound";
+import { ParticleNetwork } from "@/components/ParticleNetwork";
 
 const Experience = () => {
   const { id } = useParams();
@@ -14,7 +15,8 @@ const Experience = () => {
 
   return (
     <Layout>
-      <div style={style}>
+      <ParticleNetwork color={exp.brand.primary} />
+      <div style={style} className="relative z-10">
         <section className="container-wide pt-10">
           <Link to="/experiencias" className="inline-flex items-center gap-2 text-xs font-bold tracking-widest uppercase text-foreground/70 hover:text-foreground">
             <ArrowLeft size={16} /> Experiências
