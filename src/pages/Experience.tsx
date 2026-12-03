@@ -28,8 +28,8 @@ const Experience = () => {
           </div>
         </section>
 
-        <section className="container-wide py-16 grid gap-12 md:grid-cols-[1fr_2fr]">
-          <div>
+        <section className="container-wide py-16">
+          <div className="mb-14">
             <h2 className="mb-4 text-xs font-bold tracking-widest uppercase text-muted-foreground">Ferramentas</h2>
             <div className="flex flex-wrap gap-2">
               {exp.tools.map((t) => (
@@ -43,13 +43,13 @@ const Experience = () => {
             {exp.roles.map((role, index) => {
               const onRight = index % 2 === 0;
               return (
-                <li key={role.title} className="relative pl-10 md:grid md:grid-cols-2 md:gap-16 md:pl-0">
+                <li key={role.title} className="relative pl-10 md:grid md:grid-cols-2 md:pl-0">
                   <span aria-hidden className="absolute left-3 top-1.5 h-4 w-4 -translate-x-1/2 rounded-full bg-[hsl(var(--brand))] ring-4 ring-background md:left-1/2" />
                   <div
                     className={
                       onRight
-                        ? "md:col-start-2 md:row-start-1"
-                        : "md:col-start-1 md:row-start-1 md:text-right"
+                        ? "md:col-start-2 md:row-start-1 md:pl-12"
+                        : "md:col-start-1 md:row-start-1 md:pr-12 md:text-right"
                     }
                   >
                     <p className="text-xs font-bold tracking-widest uppercase text-muted-foreground">
