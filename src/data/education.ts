@@ -102,8 +102,8 @@ export const schools: School[] = [
     logo: pucprLogo,
     website: "https://www.pucpr.br/",
     socialLinks: {
-      linkedin: "https://www.linkedin.com/school/pontificia-universidade-catolica-do-parana/",
       instagram: "https://www.instagram.com/pucproficial/?hl=pt-br",
+      linkedin: "https://www.linkedin.com/school/pontificia-universidade-catolica-do-parana/",
     },
     tags: ["UNIVERSIDADE"],
     year: "2026 - 2029",
@@ -249,5 +249,3 @@ export const schools: School[] = [
     ],
   },
 ];
-
-
