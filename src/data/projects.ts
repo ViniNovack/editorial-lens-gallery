@@ -180,13 +180,15 @@ Além de representar um projeto de interesse pessoal, essa aplicação também f
     client: "PUCPR",
     tools: ["SQL", "MYSQL", "WORKBENCH"],
     github: "https://github.com/ViniNovack/Banco_de_Dados_Aeroporto",
-    description: `Neste projeto, desenvolvi junto à minha equipe um banco de dados voltado ao gerenciamento da infraestrutura e das operações de um aeroporto. Em vez de seguirmos projetos mais convencionais, como lojas ou bibliotecas, decidimos trabalhar com um cenário mais complexo e desafiador: um aeroporto inspirado no Aeroporto Internacional Afonso Pena, em Curitiba.
+    description: `O Track Manager foi um dos meus projetos favoritos da faculdade, pois marcou meu primeiro contato mais aprofundado com um projeto de dados inspirado em um cenário real. Eu e minha equipe queríamos fugir de temas convencionais, como lojas e sistemas de empréstimos. Por isso, escolhemos desenvolver um sistema para gerenciar a infraestrutura e as operações de um aeroporto.
 
-A proposta envolveu pesquisar e representar diferentes elementos desse ambiente, como pistas, pistas de táxi, hangares, portões, áreas de manobra, aeronaves, companhias e operações de rota e solo. No desenvolvimento, trabalhamos desde a modelagem conceitual e lógica até a implementação do banco em MySQL, utilizando chaves primárias e estrangeiras para estabelecer os relacionamentos entre as entidades.
+Após explorar possibilidades e conversar com o professor, definimos o gerenciamento das pistas de pouso e decolagem como foco. Como não conhecíamos o funcionamento de um aeroporto, utilizamos o Aeroporto Internacional Afonso Pena, em Curitiba, como referência. Pesquisamos sua estrutura e o contexto da aviação para construir uma solução mais próxima da realidade.
 
-Um dos pontos interessantes foi perceber como um problema do mundo real pode exigir uma estrutura de dados bastante ampla. O modelo contempla, por exemplo, o relacionamento entre aeronaves e companhias, funcionários e setores, operações de rota e operações de solo, além do controle de solicitações e de terceiros.
+O desenvolvimento passou pelas etapas de modelagem conceitual, modelagem lógica e implementação em MySQL. Durante o processo, a estrutura evoluiu: novas entidades foram incluídas, outras modificadas e algumas removidas conforme entendíamos melhor as necessidades do sistema. Trabalhamos com relacionamentos entre tabelas, chaves primárias e estrangeiras, views, índices, análise de consultas com EXPLAIN, transações com COMMIT e ROLLBACK e controle de permissões de acesso.
 
-Esse projeto também me permitiu conhecer melhor o universo da aviação enquanto pesquisava informações para tornar a modelagem mais próxima da realidade. Ao mesmo tempo, pude me aprofundar justamente em uma área pela qual tenho bastante interesse: bancos de dados. Por isso, considero este um dos meus projetos favoritos, não apenas pelo resultado técnico, mas principalmente pela experiência de transformar um cenário complexo e pouco convencional em uma estrutura de dados organizada e funcional.`,
+O projeto me ajudou a compreender não apenas como implementar um banco de dados, mas também a importância das decisões tomadas durante sua construção. Foi necessário pesquisar, discutir alternativas e revisar estruturas para chegar a um modelo consistente.
+
+Foi muito gratificante desenvolver um projeto tão desafiador em equipe. Mesmo trabalhando com um cenário que inicialmente desconhecíamos, avançamos por meio de pesquisa, colaboração e troca de ideias. A experiência ampliou meus conhecimentos técnicos e reforçou meu interesse pela área de dados.`,
     coverImage: trackCover,
     images: [
       [trackBanner, trackErFisico],
