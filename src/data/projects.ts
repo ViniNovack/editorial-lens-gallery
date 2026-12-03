@@ -31,6 +31,9 @@ import trackBanner from "@/assets/track-banner.jpg";
 import trackErFisico from "@/assets/track-er-fisico.png";
 import trackErConceitual from "@/assets/track-er-conceitual.png";
 import trackWorkbench from "@/assets/track-workbench.png";
+import plantaUtilizada from "@/assets/planta_utilizada.png";
+import modeloLogico from "@/assets/modelo_logico.png";
+import fotoEquipeAeroporto from "@/assets/foto_da_equipe_aeroporto.jpg";
 
 export interface Demonstration {
   label: string;
@@ -191,8 +194,10 @@ O projeto me ajudou a compreender não apenas como implementar um banco de dados
 Foi muito gratificante desenvolver um projeto tão desafiador em equipe. Mesmo trabalhando com um cenário que inicialmente desconhecíamos, avançamos por meio de pesquisa, colaboração e troca de ideias. A experiência ampliou meus conhecimentos técnicos e reforçou meu interesse pela área de dados.`,
     coverImage: trackCover,
     images: [
-      [trackBanner, trackErFisico],
-      [trackErConceitual, trackWorkbench],
+      trackCover,
+      plantaUtilizada,
+      modeloLogico,
+      fotoEquipeAeroporto,
     ],
   }
 ];
