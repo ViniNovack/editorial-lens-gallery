@@ -5,8 +5,8 @@ import { useTheme } from "next-themes";
 
 const navItems = [
   { label: "Experiências", path: "/experiencias" },
-  { label: "Projetos", path: "/work" },
   { label: "Formação", path: "/formacao" },
+  { label: "Projetos", path: "/work" },
   { label: "Sobre", path: "/contact" },
 ];
 
