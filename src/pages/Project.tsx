@@ -69,7 +69,7 @@ const Project = () => {
             <RevealText><div><p className="text-label mb-2">Ano</p><p>{project.year}</p></div></RevealText>
             <RevealText><div><p className="text-label mb-2">Categorias</p><div className="flex flex-wrap gap-2">{project.tags.map((tag) => <span key={tag} className="text-sm border border-separator px-3 py-1">{tag}</span>)}{project.id === "track-manager" && <span className="text-sm border border-separator px-3 py-1">PESQUISA</span>}</div></div></RevealText>
             {project.tools && project.tools.length > 0 && (
-              <RevealText><div><p className="text-label mb-2">Ferramentas</p><div className="flex flex-wrap gap-2">{project.tools.map((tool) => <span key={tool} className="flex items-center gap-1.5 text-sm border border-separator px-3 py-1"><ToolIcon tool={tool} />{tool}</span>)}</div></div></RevealText>
+              <RevealText><div><p className="text-label mb-2">Ferramentas</p><div className="flex flex-wrap gap-2">{project.tools.map((tool) => <span key={tool} className={`flex items-center ${tool === "C" ? "" : "gap-1.5"} text-sm border border-separator px-3 py-1`}><ToolIcon tool={tool} />{tool !== "C" && tool}</span>)}</div></div></RevealText>
             )}
 
             {project.github && (
