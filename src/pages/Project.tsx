@@ -5,6 +5,7 @@ import { RevealText } from "@/components/RevealText";
 import { projects } from "@/data/projects";
 
 const brandIconSlugs: Record<string, string> = {
+  C: "c",
   PYTHON: "python",
   HTML: "html5",
   CSS: "css",
