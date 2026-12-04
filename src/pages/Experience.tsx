@@ -18,7 +18,7 @@ const Experience = () => {
       <div
         aria-hidden
         style={style}
-        className="pointer-events-none fixed inset-0 z-0 bg-background [--a:0.18] dark:[--a:0.28] [background-image:radial-gradient(ellipse_at_top_left,hsl(var(--brand)/var(--a)),transparent_60%),radial-gradient(ellipse_at_bottom_right,hsl(var(--brand-2)/var(--a)),transparent_60%)]"
+        className="pointer-events-none fixed inset-0 z-0 bg-background [--a:0.18] dark:[--a:0.28] [background-image:radial-gradient(ellipse_at_top_left,hsl(var(--brand)/var(--a)),transparent_60%),radial-gradient(ellipse_at_bottom_right,hsl(var(--brand)/var(--a)),transparent_60%)]"
       />
       <ParticleNetwork color={exp.brand.primary} />
       <div style={style} className="relative z-10">
