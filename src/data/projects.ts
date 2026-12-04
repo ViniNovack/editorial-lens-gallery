@@ -211,6 +211,7 @@ Foi muito gratificante desenvolver um projeto tão desafiador em equipe. Mesmo t
     year: "2026",
     client: "PUCPR",
     tools: ["C", "JAVASCRIPT", "HTML", "CSS"],
+    github: "https://github.com/ViniNovack/TACO",
     demonstrations: [
       { label: "Demonstração", url: "https://youtu.be/lNDtr2OM9dA" },
     ],
