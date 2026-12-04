@@ -202,7 +202,7 @@ Foi muito gratificante desenvolver um projeto tão desafiador em equipe. Mesmo t
       [plantaUtilizada, modeloLogico],
       fotoEquipeAeroporto,
     ],
-  }
+  },
   {
     id: "taco",
     title: "TACO",
