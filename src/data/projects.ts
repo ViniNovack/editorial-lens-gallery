@@ -178,7 +178,7 @@ Além de representar um projeto de interesse pessoal, essa aplicação também f
     id: "track-manager",
     title: "Track Manager",
     category: "Banco de Dados",
-    tags: ["DADOS", "INOVAÇÃO"],
+    tags: ["DADOS", "INOVAÇÃO", "PESQUISA"],
     year: "2026",
     client: "PUCPR",
     tools: ["SQL", "MYSQL", "WORKBENCH"],
