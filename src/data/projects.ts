@@ -34,6 +34,10 @@ import trackWorkbench from "@/assets/track-workbench.png";
 import plantaUtilizada from "@/assets/planta_utilizada.png";
 import modeloLogico from "@/assets/modelo_logico.png";
 import fotoEquipeAeroporto from "@/assets/foto_da_equipe_aeroporto.jpg";
+import capaTaco from "@/assets/capa_taco.png";
+import inicioTaco from "@/assets/inicio_taco.png";
+import categoriasTaco from "@/assets/categorias_taco.png";
+import arvoreTaco from "@/assets/arvore_taco.png";
 
 export interface Demonstration {
   label: string;
@@ -199,4 +203,29 @@ Foi muito gratificante desenvolver um projeto tão desafiador em equipe. Mesmo t
       fotoEquipeAeroporto,
     ],
   }
+  {
+    id: "taco",
+    title: "TACO",
+    category: "Estruturas de Dados",
+    tags: ["DADOS", "ALGORITMICO", "ANALISE", "FRONT-END", "BACK-END"],
+    year: "2026",
+    client: "PUCPR",
+    tools: ["C", "JAVASCRIPT", "HTML", "CSS"],
+    demonstrations: [
+      { label: "Demonstração", url: "https://youtu.be/lNDtr2OM9dA" },
+    ],
+    description: `O projeto TACO foi um grande desafio, principalmente pelo volume de dados envolvido e pelo aprendizado de uma nova linguagem: C. Para desenvolvê-lo, tivemos que estudar bastante e explorar conceitos que ainda eram completamente novos para nós, como árvores binárias e listas dinâmicas. Foi um processo que exigiu dedicação, pesquisa e bastante prática.
+
+A proposta consistiu em desenvolver um sistema capaz de consultar de maneira rápida, simples e eficiente os dados da Tabela Brasileira de Composição de Alimentos (TACO). O objetivo era facilitar o acesso às informações nutricionais dos alimentos, permitindo localizar diferentes registros e consultar seus dados de forma organizada.
+
+Para isso, trabalhamos com a organização dos alimentos por categorias e utilizamos estruturas de dados que facilitam as buscas. Implementamos árvores binárias para indexar informações como valor energético e quantidade de proteínas, permitindo realizar consultas com base nessas características. Também utilizamos arquivos binários para armazenar e acessar os dados de maneira eficiente.
+
+Mais do que desenvolver um sistema funcional, o projeto foi uma oportunidade de colocar em prática conceitos fundamentais da programação e compreender como a escolha das estruturas de dados influencia o desempenho de uma aplicação. Foi um trabalho desafiador, que ampliou meus conhecimentos em C e minha compreensão sobre organização, armazenamento e busca de grandes volumes de informações.`,
+    coverImage: capaTaco,
+    images: [
+      [capaTaco, inicioTaco],
+      [categoriasTaco, arvoreTaco],
+    ],
+  },
+
 ];
