@@ -15,10 +15,13 @@ const Experience = () => {
 
   return (
     <Layout>
+      <div aria-hidden style={style} className="pointer-events-none fixed inset-0 z-0 bg-[hsl(0_0%_100%)] dark:hidden">
+        <div className="h-full w-full bg-[hsl(var(--brand)/0.12)]" />
+      </div>
       <div
         aria-hidden
         style={style}
-        className="pointer-events-none fixed inset-0 z-0 bg-background [--a:0.18] dark:[--a:0.28] [background-image:radial-gradient(ellipse_at_top_left,hsl(var(--brand)/var(--a)),transparent_60%),radial-gradient(ellipse_at_bottom_right,hsl(var(--brand)/var(--a)),transparent_60%)]"
+        className="pointer-events-none fixed inset-0 z-0 dark:bg-background [--a:0.18] dark:[--a:0.28] [background-image:radial-gradient(ellipse_at_top_left,hsl(var(--brand)/var(--a)),transparent_60%),radial-gradient(ellipse_at_bottom_right,hsl(var(--brand)/var(--a)),transparent_60%)]"
       />
       <ParticleNetwork color={exp.brand.primary} />
       <div style={style} className="relative z-10">
