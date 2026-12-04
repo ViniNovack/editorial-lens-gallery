@@ -66,7 +66,7 @@ const Project = () => {
           <div className="space-y-8">
             <RevealText><div><p className="text-label mb-2">Instituição</p><div className="flex items-center gap-2"><GraduationCap size={18} className="text-muted-foreground" /><p>{project.client}</p></div></div></RevealText>
             <RevealText><div><p className="text-label mb-2">Ano</p><p>{project.year}</p></div></RevealText>
-            <RevealText><div><p className="text-label mb-2">Categorias</p><div className="flex flex-wrap gap-2">{project.tags.map((tag) => <span key={tag} className="text-sm border border-separator px-3 py-1">{tag}</span>)}</div></div></RevealText>
+            <RevealText><div><p className="text-label mb-2">Categorias</p><div className="flex flex-wrap gap-2">{project.tags.map((tag) => <span key={tag} className="text-sm border border-separator px-3 py-1">{tag}</span>)}{project.id === "track-manager" && <span className="text-sm border border-separator px-3 py-1">PESQUISA</span>}</div></div></RevealText>
             {project.tools && project.tools.length > 0 && (
               <RevealText><div><p className="text-label mb-2">Ferramentas</p><div className="flex flex-wrap gap-2">{project.tools.map((tool) => <span key={tool} className="flex items-center gap-1.5 text-sm border border-separator px-3 py-1"><ToolIcon tool={tool} />{tool}</span>)}</div></div></RevealText>
             )}
@@ -98,7 +98,7 @@ const Project = () => {
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6">
                   {image.map((src, subIndex) => <img key={subIndex} src={src} alt={`${project.title} - ${index + 1}.${subIndex + 1}`} className="w-full h-full object-cover" />)}
                 </div>
-              ) : <img src={image} alt={`${project.title} - ${index + 1}`} className="w-full" />}
+              ) : <img src={image} alt={`${project.title} - ${index + 1}`} className={`w-full ${project.id === "track-manager" && (index === 0 || index === 2) ? "md:w-[90%] mx-auto" : ""}`} />}
             </div>
           ))}
         </div>
