@@ -102,6 +102,7 @@ export const schools: School[] = [
     logo: pucprLogo,
     website: "https://www.pucpr.br/",
     socialLinks: {
+      youtube: "https://www.youtube.com/@pucproficial/featured",
       instagram: "https://www.instagram.com/pucproficial/?hl=pt-br",
       linkedin: "https://www.linkedin.com/school/pontificia-universidade-catolica-do-parana/",
     },
