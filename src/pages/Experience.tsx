@@ -15,7 +15,7 @@ const Experience = () => {
 
   return (
     <Layout>
-      <div aria-hidden style={style} className="pointer-events-none fixed inset-0 z-0 bg-[hsl(38_45%_95%)] dark:hidden" />
+      <div aria-hidden style={style} className="pointer-events-none fixed inset-0 z-0 dark:hidden [background-image:linear-gradient(to_bottom,hsl(var(--brand)/0.45),hsl(var(--brand)/0.15)_45%,hsl(38_45%_96%))]" />
       <div
         aria-hidden
         style={style}
