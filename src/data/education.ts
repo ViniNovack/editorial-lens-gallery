@@ -137,6 +137,11 @@ export const schools: School[] = [
     fullName: "Harvard",
     logo: harvardUniversityShield,
     website: "https://www.harvard.edu/",
+    socialLinks: {
+      youtube: "https://www.youtube.com/@harvard",
+      instagram: "https://www.instagram.com/harvard?utm_source=ig_web_button_share_sheet&avpt=ZDNlZDc0MzIxNw==",
+      linkedin: "https://www.linkedin.com/school/harvard-university",
+    },
     tags: ["UNIVERSIDADE", "CURSOS"],
     year: "2024",
     description: "A Universidade Harvard é uma das instituições de ensino superior mais antigas e reconhecidas dos Estados Unidos, fundada em 1636 e localizada em Cambridge, Massachusetts. Ao longo de sua história, tornou-se uma referência internacional em educação, pesquisa e produção de conhecimento, reunindo diversas áreas de estudo e uma comunidade acadêmica formada por estudantes, professores e pesquisadores de diferentes partes do mundo.\n\nHarvard possui uma forte tradição de excelência acadêmica e pesquisa, com escolas e programas dedicados a diferentes campos do conhecimento. A universidade também se destaca por sua contribuição para a ciência, tecnologia, artes, humanidades, negócios, direito, medicina e outras áreas, além de manter iniciativas educacionais abertas ao público, como cursos online que permitem que pessoas de diferentes lugares tenham acesso a conteúdos produzidos pela instituição.",
