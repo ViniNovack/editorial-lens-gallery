@@ -196,6 +196,11 @@ export const schools: School[] = [
     title: "Curso em Vídeo",
     logo: cursoEmVideoLogo,
     website: "https://www.cursoemvideo.com/",
+    socialLinks: {
+      youtube: "https://www.youtube.com/@cursoemvideo",
+      instagram: "https://www.instagram.com/cursoemvideo?utm_source=ig_web_button_share_sheet&lqvp=ZDNlZDc0MzIxNw==",
+      linkedin: "https://br.linkedin.com/company/curso-em-v%C3%ADdeo",
+    },
     tags: ["CURSOS"],
     year: "2026",
     description: "Criado por Gustavo Guanabara, o Curso em Vídeo ajuda milhões de pessoas a aprender tecnologia de forma gratuita, acessível e prática.\n\nGustavo Guanabara é professor de tecnologia e atua na área da educação desde 1994. Ao longo de mais de 30 anos de carreira, lecionou em diferentes níveis de ensino, da educação infantil aos cursos técnicos, universidades e preparatórios para concursos públicos. Também atua como palestrante em eventos de tecnologia e educação, compartilhando sua experiência com estudantes, professores e profissionais de todo o Brasil.\n\nCriador do Curso em Vídeo e do [Estudonauta](https://www.estudonauta.com/), tornou-se uma das principais referências em educação tecnológica no Brasil. Mantém um dos maiores canais de tecnologia em língua portuguesa no YouTube, onde já ajudou milhões de pessoas a dar os primeiros passos na programação.",
