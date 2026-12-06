@@ -1,4 +1,4 @@
-import { useState, useRef } from "react";
+import { useState, useRef, useEffect, lazy, Suspense } from "react";
 import { Layout } from "@/components/Layout";
 import { Linkedin, Github } from "lucide-react";
 import { RevealText } from "@/components/RevealText";
@@ -7,7 +7,27 @@ import welcomeBgAsset from "@/assets/welcome-bg.jpg.asset.json";
 import capaModoClaro from "@/assets/Capa_modo_claro.png";
 import capaDeBaixoClaro from "@/assets/Capa_de_baixo_claro.png";
 
+const DeskScene = lazy(() => import("@/components/DeskScene"));
+
+const detectWebGL = () => {
+  try {
+    const c = document.createElement("canvas");
+    return !!(c.getContext("webgl2") || c.getContext("webgl"));
+  } catch {
+    return false;
+  }
+};
+
 const Index = () => {
+  const [hasWebGL] = useState(detectWebGL);
+  const [isDark, setIsDark] = useState(() => document.documentElement.classList.contains("dark"));
+  useEffect(() => {
+    const el = document.documentElement;
+    const obs = new MutationObserver(() => setIsDark(el.classList.contains("dark")));
+    obs.observe(el, { attributes: true, attributeFilter: ["class"] });
+    return () => obs.disconnect();
+  }, []);
+
   const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
   const containerRef = useRef<HTMLDivElement>(null);
 
@@ -37,16 +57,23 @@ const Index = () => {
             transform: `translate(${-mousePosition.x * 30}px, ${-mousePosition.y * 30}px) scale(1.05)`,
           }}
         >
-          <img
-            src={capaModoClaro}
-            alt=""
-            className="w-full h-full object-cover dark:hidden"
-          />
-          <img
-            src={workspaceAsset.url}
-            alt="Workspace setup"
-            className="hidden w-full h-full object-cover dark:block"
-          />
+          <Suspense
+            fallback={
+              <>
+                <img src={capaModoClaro} alt="" className="w-full h-full object-cover dark:hidden" />
+                <img src={workspaceAsset.url} alt="Workspace setup" className="hidden w-full h-full object-cover dark:block" />
+              </>
+            }
+          >
+            {hasWebGL ? (
+              <DeskScene light={!isDark} key={isDark ? "d" : "l"} />
+            ) : (
+              <>
+                <img src={capaModoClaro} alt="" className="w-full h-full object-cover dark:hidden" />
+                <img src={workspaceAsset.url} alt="Workspace setup" className="hidden w-full h-full object-cover dark:block" />
+              </>
+            )}
+          </Suspense>
         </div>
 
         <div className="absolute inset-0 bg-primary/10" />
