@@ -1,25 +1,12 @@
-import { useState, useRef, useEffect, lazy, Suspense } from "react";
+import { useState, useEffect } from "react";
 import { Layout } from "@/components/Layout";
 import { Linkedin, Github } from "lucide-react";
 import { RevealText } from "@/components/RevealText";
-import workspaceAsset from "@/assets/workspace-setup-v2.jpg.asset.json";
 import welcomeBgAsset from "@/assets/welcome-bg.jpg.asset.json";
-import capaModoClaro from "@/assets/Capa_modo_claro.png";
 import capaDeBaixoClaro from "@/assets/Capa_de_baixo_claro.png";
-
-const DeskScene = lazy(() => import("@/components/DeskScene"));
-
-const detectWebGL = () => {
-  try {
-    const c = document.createElement("canvas");
-    return !!(c.getContext("webgl2") || c.getContext("webgl"));
-  } catch {
-    return false;
-  }
-};
+import DeskComposition from "@/components/DeskComposition";
 
 const Index = () => {
-  const [hasWebGL] = useState(detectWebGL);
   const [isDark, setIsDark] = useState(() => document.documentElement.classList.contains("dark"));
   useEffect(() => {
     const el = document.documentElement;
@@ -28,55 +15,10 @@ const Index = () => {
     return () => obs.disconnect();
   }, []);
 
-  const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
-  const containerRef = useRef<HTMLDivElement>(null);
-
-  const handleMouseMove = (e: React.MouseEvent) => {
-    if (!containerRef.current) return;
-
-    const rect = containerRef.current.getBoundingClientRect();
-    const centerX = rect.width / 2;
-    const centerY = rect.height / 2;
-
-    const x = (e.clientX - rect.left - centerX) / centerX;
-    const y = (e.clientY - rect.top - centerY) / centerY;
-
-    setMousePosition({ x, y });
-  };
-
   return (
     <Layout noPadding>
-      <section
-        ref={containerRef}
-        onMouseMove={handleMouseMove}
-        className="relative h-screen overflow-hidden"
-      >
-        <div
-          className="absolute inset-[-40px] transition-transform duration-700 ease-out"
-          style={{
-            transform: `translate(${-mousePosition.x * 30}px, ${-mousePosition.y * 30}px) scale(1.05)`,
-          }}
-        >
-          <Suspense
-            fallback={
-              <>
-                <img src={capaModoClaro} alt="" className="w-full h-full object-cover dark:hidden" />
-                <img src={workspaceAsset.url} alt="Workspace setup" className="hidden w-full h-full object-cover dark:block" />
-              </>
-            }
-          >
-            {hasWebGL ? (
-              <DeskScene light={!isDark} key={isDark ? "d" : "l"} />
-            ) : (
-              <>
-                <img src={capaModoClaro} alt="" className="w-full h-full object-cover dark:hidden" />
-                <img src={workspaceAsset.url} alt="Workspace setup" className="hidden w-full h-full object-cover dark:block" />
-              </>
-            )}
-          </Suspense>
-        </div>
-
-        <div className="absolute inset-0 bg-primary/10" />
+      <section className="relative h-screen overflow-hidden">
+        <DeskComposition light={!isDark} key={isDark ? "dark" : "light"} />
 
         <div className="absolute bottom-0 left-0 right-0 h-48 md:h-64 bg-gradient-to-b from-transparent via-primary/15 to-primary/30 z-[5] pointer-events-none" />
 
@@ -88,7 +30,7 @@ const Index = () => {
           </h1>
         </div>
 
-        <div className="absolute bottom-8 md:bottom-12 right-6 md:right-12 z-10 flex flex-row gap-3">
+        <div className="absolute bottom-8 md:bottom-12 left-6 md:left-auto right-6 md:right-12 z-10 flex flex-row flex-wrap justify-end gap-3">
           <a
             href="https://www.linkedin.com/in/vininovack"
             target="_blank"

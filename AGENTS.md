@@ -1,2 +1,2 @@
 
-- Home hero 3D desk lives in src/components/DeskScene.tsx (R3F v8 / drei v9, React 18), lazy-loaded with the photos as fallback; objects are procedural with canvas textures — keeps bundle small and works without WebGL.
+- Home desk uses static, lossless masked image layers from src/data/desk-composition.ts, assembled at native resolution by DeskComposition with the active theme's original photo as fallback — preserves reference details without WebGL or scaling seams; hidden surfaces must be filled before independent object animation.
