@@ -187,6 +187,9 @@ Além de representar um projeto de interesse pessoal, essa aplicação também f
     client: "PUCPR",
     tools: ["SQL", "MYSQL", "WORKBENCH"],
     github: "https://github.com/ViniNovack/Banco_de_Dados_Aeroporto",
+    demonstrations: [
+      { label: "Demonstração", url: "https://youtu.be/SHNs-UjQ6VQ" },
+    ],
     description: `O Track Manager foi um dos meus projetos favoritos da faculdade, pois marcou meu primeiro contato mais aprofundado com um projeto de dados inspirado em um cenário real. Eu e minha equipe queríamos fugir de temas convencionais, como lojas e sistemas de empréstimos. Por isso, escolhemos desenvolver um sistema para gerenciar a infraestrutura e as operações de um aeroporto.
 
 Após explorar possibilidades e conversar com o professor, definimos o gerenciamento das pistas de pouso e decolagem como foco. Como não conhecíamos o funcionamento de um aeroporto, utilizamos o Aeroporto Internacional Afonso Pena, em Curitiba, como referência. Pesquisamos sua estrutura e o contexto da aviação para construir uma solução mais próxima da realidade.
