@@ -38,6 +38,12 @@ import capaTaco from "@/assets/capa_taco.png";
 import inicioTaco from "@/assets/inicio_taco.png";
 import categoriasTaco from "@/assets/categorias_taco.png";
 import arvoreTaco from "@/assets/arvore_taco.png";
+import capaSensorRacers from "@/assets/capa_Sensor_Racers.png";
+import caixasDeFrente from "@/assets/caixas_de_frente.png";
+import caixasSensores from "@/assets/caixas_sensores.png";
+import caixasInteiras from "@/assets/caixas_inteiras.png";
+import corridaSensorInicio from "@/assets/corrida_sensor_inicio.png";
+import corridaSensorMapas from "@/assets/corrida_sensor_mapas.png";
 
 export interface Demonstration {
   label: string;
@@ -229,6 +235,34 @@ Mais do que desenvolver um sistema funcional, o projeto foi uma oportunidade de 
     images: [
       [capaTaco, inicioTaco],
       [categoriasTaco, arvoreTaco],
+    ],
+  },
+  {
+    id: "sensor-racers",
+    title: "Sensor Racers",
+    category: "Conectividade",
+    tags: ["DADOS", "ALGORITMICO", "ANALISE", "FRONT-END", "BACK-END", "CONECTIVIDADE", "CRIATIVIDADE"],
+    year: "2026",
+    client: "PUCPR",
+    tools: ["C", "JAVASCRIPT", "HTML", "CSS", "ECLIPSE MOSQUITTO"],
+    github: "https://github.com/ViniNovack/Sensor_Racers",
+    description: `Entre os projetos desenvolvidos com minha equipe, o Sensor Racers foi um dos que mais exigiram criatividade e dedicação. O desafio proposto pela disciplina era integrar três ESP32 utilizando o protocolo MQTT, permitindo a troca de informações entre os dispositivos e uma interface central. Em vez de seguir as aplicações mais comuns, como automação residencial ou monitoramento de ambientes, decidimos explorar uma ideia diferente: criar um jogo de corrida!
+
+O resultado foi uma competição para três jogadores, cada um controlando seu personagem por meio de um dispositivo físico. Utilizamos três tipos de sensores: potenciômetro, botão de fim de curso e sensor ultrassônico. Cada um representa uma mecânica diferente, na qual os participantes precisam ajustar um ângulo, acertar o momento de um clique ou posicionar a mão na distância indicada para conquistar avanços na corrida.
+
+Cada ESP32 coleta as informações do sensor conectado e as transmite utilizando MQTT. Para gerenciar essa comunicação, implementamos o broker Eclipse Mosquitto, que distribui as mensagens entre os controles e o dashboard, construído com HTML, CSS e JavaScript.
+
+A interface interpreta os dados recebidos, identifica os acertos e erros e calcula o progresso de cada participante. Depois, envia as posições atualizadas aos respectivos ESP32, que apresentam essas informações em seus displays. Dessa maneira, conseguimos integrar as ações físicas dos jogadores aos acontecimentos exibidos na tela.
+
+A disputa acontece em um percurso de 750 metros, separado em cinco etapas. Cada fase apresenta novos ambientes, obstáculos e desafios com dificuldade crescente, tornando a competição mais dinâmica. O objetivo é superar as provas e chegar à linha de chegada antes dos demais participantes!
+
+Desenvolver o Sensor Racers foi muito além de programar sensores e montar uma interface. Tivemos a oportunidade de integrar conhecimentos de IoT, sistemas ciberfísicos, microcontroladores e desenvolvimento web em uma única aplicação. Foi um trabalho que nos desafiou a pensar fora do convencional e transformou um exercício de conectividade em uma experiência interativa.`,
+    coverImage: capaSensorRacers,
+    hoverImage: capaSensorRacers,
+    images: [
+      capaSensorRacers,
+      [caixasDeFrente, caixasSensores, caixasInteiras],
+      [corridaSensorInicio, corridaSensorMapas],
     ],
   },
 
